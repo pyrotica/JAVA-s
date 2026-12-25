@@ -56,6 +56,9 @@ public class bigreviw1 {
             default:
                 System.out.println("Opção ivalida");
                 break;
+                
         }
+        ler.close();
+
     }
 }

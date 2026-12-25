@@ -15,5 +15,6 @@ public class reviw1{
 
         System.out.println("\nO primeiro numero digitado foi: "+n1+"\nO segundo numero digitado foi "+ n2);
         System.out.println("A soma foi: "+soma+"\nA subtração deles foi "+ sub);
+        ler.close();
     }
 }

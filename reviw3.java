@@ -24,5 +24,6 @@ public class reviw3 {
         }else{
             System.out.println("\nA multiplicação foi: "+mult+"\nA divisão deles foi "+ div);
         }
+        ler.close();
     }
 }

@@ -17,5 +17,7 @@ public class reviw2 {
         }else{
             System.out.println("O segundo numero ("+n2+") é maior que o primeiro numero ("+n1+")");
         }
+        ler.close();
+
     }
 }
